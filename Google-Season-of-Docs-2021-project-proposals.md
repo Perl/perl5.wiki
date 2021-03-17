@@ -60,6 +60,6 @@ To learn more about this project, please [contact Jason McIntosh](mailto:jmac@jm
 
 ## Project idea: *Your idea here*
 
-Feel free to add more project ideas here, if you happen to have write-access to this wiki--and in any event, you can [contact Jason McIntosh](mailto:jmac@jmac.org), drop by the `#docs` IRC channel on irc.perl.org, or join the `#season-of-docs` channel in [the Write the Docs Slack](https://www.writethedocs.org/slack/).
+Feel free to add more project ideas here, if you happen to have write-access to this wiki--and in any event, you can [contact Jason McIntosh](mailto:jmac@jmac.org), drop by the `#docs` IRC channel on [irc.perl.org](http://www.irc.perl.org), or join the `#season-of-docs` channel in [the Write the Docs Slack](https://www.writethedocs.org/slack/).
 
 The deadline to submit a final project proposal to Google is March 26, 2021 at 18:00 UTC.
