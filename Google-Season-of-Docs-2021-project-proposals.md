@@ -38,7 +38,7 @@ We wish to end up with a roadmap that describes specific, actionable ways that P
 
 We want to transform to docs from their present teetering patchwork pile into a consistent, well-organized, and approachable body of work. The labor of all that revision will constitute a separate project—or, better stated, *many* future follow-up projects. *This* project will focus on indentifying the current documentation’s needs, describing them, and putting them into some sort of workable order.
 
-If your deliverable makes the Perl community excited to start setting up new projects and tearing into new doc patches, then you’ll have succeeded at this task.
+If the roadmap directly results in at least two new Perl documentation projects commencing within six months of its delivery, we will consider this endeavor a success.
 
 ### Skills needed
 
