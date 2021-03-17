@@ -8,6 +8,8 @@ https://developers.google.com/season-of-docs/docs/project-ideas
 
 Hello! This wiki page is the “project proposal page” for Perl’s participation in [the 2021 Google Season of Docs](https://developers.google.com/season-of-docs). This year's GSoD mandates that every participating organization create a public space to help discuss project ideas prior to the March 26 deadline--and this is that, for Perl.
 
+This work is happening in coordination with [The Perl Foundation](https://www.perlfoundation.org).
+
 ## About Perl (and its docs)
 
 [Perl](https://www.perl.org) is a free, open-source, general-purpose programming language originally developed by Larry Wall in the 1980s. Fast, flexible, and expressive, Perl quickly found its way onto just about every Unix-derived operating system (and then some).
