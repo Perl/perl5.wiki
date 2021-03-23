@@ -56,6 +56,8 @@ Your main contact for this position is Jason McIntosh (<jmac@jmac.org>), the hea
 
 The writer we hire for this role will have access to The Perl Foundation’s Slack, for which we’ll set up a special channel to discuss this project in a friendly chat environment with other helpful volunteers.
 
+Other volunteers include Dan Book, who (among many other things!) set up [the current Perl documentation website at perldoc.pl](https://perldoc.pl).
+
 ### Contact info
 
 To learn more about this project, please [contact Jason McIntosh](mailto:jmac@jmac.org), or drop by the `#docs` IRC channel on irc.perl.org.
