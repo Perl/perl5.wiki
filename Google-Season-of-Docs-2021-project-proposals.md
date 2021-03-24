@@ -60,7 +60,7 @@ Other volunteers include Dan Book, who (among many other things!) set up [the cu
 
 ### Budget and such
 
-The final budget is TBD, but given the scope of this project I would expect to ask for the maximum that GSoD allows (US$15,000), with the majority going to the hired technical writer. A lesser amount would be reserved for commissioned design or artwork, as needed. We would reserve the option to award modest stipends to the project's dedicated community volunteers, per GSoD rules.
+The final budget is TBD, but given the scope of this project I would expect to ask for the maximum that GSoD allows (US$15,000), with the majority going to the hired technical writer. A lesser amount would be reserved for commissioned design or artwork, as needed, as well as miscellaneous overhead costs. We would reserve the option to award modest stipends to the project's dedicated community volunteers, per GSoD rules.
 
 ### Contact info
 
