@@ -1,4 +1,4 @@
-This document presents a project proposed by The Perl Foundation for Google's 2021 Season of Docs program.
+This document presents a project proposed by The Perl Foundation for Google's 2021 Season of Docs program. It was submitted to GSoD on March 26, 2021.
 
 ## About Perl (and its docs)
 
