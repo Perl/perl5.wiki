@@ -1,28 +1,20 @@
-<!--
-Create a project proposal page. The proposal page includes a list of key needs, goals, or problems, possible documentation solutions, and possible metrics. This page should be public, and allow for community contribution and discussion. Include information for technical writers who would like to participate—where should they ask questions, express interest, or go learn more about your project? (See the project ideas list for examples.)
+# GSoD 2021 Proposal: Audit Perl's documentation
 
-https://developers.google.com/season-of-docs/docs/project-ideas
--->
-
-# Perl's GSoD 2021 project proposal page
-
-Hello! This wiki page is the “project proposal page” for Perl’s participation in [the 2021 Google Season of Docs](https://developers.google.com/season-of-docs). This year's GSoD mandates that every participating organization create a public space to help discuss project ideas prior to the March 26 deadline--and this is that, for Perl.
-
-This work is happening in coordination with [The Perl Foundation](https://www.perlfoundation.org).
+This document presents a project proposed by The Perl Foundation for Google's 2021 Season of Docs program.
 
 ## About Perl (and its docs)
 
 [Perl](https://www.perl.org) is a free, open-source, general-purpose programming language originally developed by Larry Wall in the 1980s. Fast, flexible, and expressive, Perl quickly found its way onto just about every Unix-derived operating system (and then some).
 
-During the 1990s, Perl’s ubiquity and ease of use played an integral role in the explosive growth of the infant Web. Today, Perl enjoys ongoing maintenance and development thanks to a [core team](https://perldoc.perl.org/perlgov#The-Core-Team) of volunteers, and it remains a part of countless computers' internal toolkits.
+During the 1990s, Perl’s ubiquity and ease of use played an integral role in the explosive growth of the infant Web. Today, Perl enjoys ongoing maintenance and development thanks to a [core team](https://perldoc.perl.org/perlgov#The-Core-Team) of volunteers. It remains a part of countless computers' internal toolkits, and continues to power software including critical operating system features, websites of every sort, and myriad creative hobby projects.
 
 In early 2021, the Perl project adopted [a new style guide for its own dizzyingly voluminous documentation](https://perldoc.pl/blead/perldocstyle), and began to organize a new docs team. Perl’s participation in Google’s 2021 Season of Docs is part of this new effort.
 
-## Project idea: Run a full documentation audit
+## About this project
 
-Full disclosure: this overtly adapts [one of GSoD’s sample project ideas](https://developers.google.com/season-of-docs/docs/project-ideas#project_idea_do_a_documentation_audit). But it’s such a good idea, and so applicable to Perl, that it just might fits the bill almost as-written.
+Full disclosure: this overtly adapts [one of GSoD’s sample project ideas](https://developers.google.com/season-of-docs/docs/project-ideas#project_idea_do_a_documentation_audit). But it’s such a good idea, and so applicable to Perl, that we couldn't help but pick it up and make it our own.
 
-### The problem to solve
+### The problem
 
 Perl has _a lot_ of documentation.
 
@@ -30,44 +22,74 @@ If you install the latest version of Perl on your computer, you’ll end up with
 
 None of this is surprising when you consider Perl’s history stretching into the previous millennium; features pile on features, over the years, and so goes the documentation. But while every sentence in Perl’s reams of docs might be technically accurate, the whole colllection is confoundingly labyrinthine to veteran Perl programmers—and utterly impenetrable to new users.
 
-What Perl needs now, as it prepares for [its first major-version increase since the 1990s](https://www.perl.com/article/announcing-perl-7/?ref=alian.info), is a thorough audit of all this documentation by a focused technical writer. We need help identifying the most urgent needs of Perl’s documentation in order to make it accessible and friendly to new programmers while remaining a powerful reference that remembers its the rich history of its subject matter.
+What Perl needs now, as it prepares for [its first major-version increase since the 1990s](https://www.perl.com/article/announcing-perl-7/), is a thorough audit of all this documentation by a focused technical writer. We need help identifying the most urgent needs of Perl’s documentation in order to make it accessible and friendly to new programmers--while remaining a comprehensive and convenient reference that draws on its own deep history.
 
-### How we’ll measure success
+### This project's scope
 
-We wish to end up with a roadmap that describes specific, actionable ways that Perl’s docs need to change, and in what priority-order, to meet the goals set by the new style guide.
+This project includes the following goals:
 
-We want to transform to docs from their present teetering patchwork pile into a consistent, well-organized, and approachable body of work. The labor of all that revision will constitute a separate project—or, better stated, *many* future follow-up projects. *This* project will focus on indentifying the current documentation’s needs, describing them, and putting them into some sort of workable order.
+* A comprehensive audit of Perl's documentation. We expect this two fall into two major categories:
+    * A thorough review of the documentation's *content*, all hundred-ish man pages of it (including that enormous function reference).
+    * An equally thorough review of the documentation's *presentation*, with an eye to its organization and discoverability. This includes not just its distributed man pages but its presence and availability on the web.
+* Creation of a detailed "gap analysis" examining the difference (and the distance) between the present state of Perl's documentation, and the ideally organized, newcomer-friendly documentation called for by the new Perl style guide.
+* Delivery of a roadmap of discrete, actionable steps that the Perl project can take to bridge that gap.
+* Publication of the output of the previous two steps, hiring additional art and design resources as needed.
 
-If the roadmap directly results in at least two new Perl documentation projects commencing within six months of its delivery, we will consider this endeavor a success.
+The project's goals _do not_ include:
 
-### Skills needed
+* Direct editing or revision of any of Perl's constituent documentation (a.k.a. "doc patches").
+* Any changes made to the websites or other public resources that host, publish, or otherwise make available Perl's documentation.
 
-The tech writer taking on this project should feel comfortable with reading and reviewing programming language documentation, and feel confident about what makes for great docs.
+That said, we do expect the roadmap--the ultimate deliverable of this project--to lead directly to many further projects fitting the above two descriptions.
 
-Specific knowledge about and experience with auditing an existing body of documentation would be excellent, of course.
+We estimate the total time required to complete this project as between three and six months.
 
-**Prior expertise or even familiarity with Perl is *not* necessary.** In fact, an outsider's viewpoint would prove advantageous to this project, better able to catch oddities too-easily overlooked by those who have marinated in this documentation for many years.
+### Project personnel
 
-But if you do happen to already know Perl, that's good too!
+At the time of this application, the project's organizer is in contact with a number of candidates for the technical writer role.
 
-### Volunteers
+While the writer should ideally have experience in auditing documentation and comfort with reading programming-language docs, they need not have prior expertise with Perl. Given the project's interest in improving approachability for new users, an outsider's perspective might even prove advantageous here.
 
-Your main contact for this position is Jason McIntosh (<jmac@jmac.org>), the head of Perl’s nascent docs team.
+The project's dedicated volunteer support team so far includes Jason McIntosh and Dan Book, the latter of whom created [Perl's official documentation website](https://perldoc.pl).
 
-The writer we hire for this role will have access to The Perl Foundation’s Slack, for which we’ll set up a special channel to discuss this project in a friendly chat environment with other helpful volunteers.
+The hired writer will have access to The Perl Foundation's own Slack during the project, giving them direct access to various Perl subject-matter experts also interested in this project's success.
 
-Other volunteers include Dan Book, who (among many other things!) set up [the current Perl documentation website at perldoc.pl](https://perldoc.pl).
+## Measuring this project's success
 
-### Budget and such
+Perl, as a long-lived open-source project, has only very recently begun to consider the maintenance and improvement of its own documentation as a discrete sub-project. Prior to 2021, it has never considered metrics based on documentation quality alone. As such, we feel we can set rather modest qualifiers for initial success.
 
-The final budget is TBD, but given the scope of this project I would expect to ask for the maximum that GSoD allows (US$15,000), with the majority going to the hired technical writer. A lesser amount would be reserved for commissioned design or artwork, as needed, as well as miscellaneous overhead costs. We would reserve the option to award modest stipends to the project's dedicated community volunteers, per GSoD rules.
+We shall set, as our success-metric, the Perl community's completion of at least two of this project's initial recommended actions within six months of the report's publication.
 
-### Contact info
+## Project budget
 
-To learn more about this project, please [contact Jason McIntosh](mailto:jmac@jmac.org), or drop by the `#docs` IRC channel on irc.perl.org.
+This project's budget exists mainly to support a single expert who will intensely study a very large corpus of documentation, and then deliver a report and recommendations about it. Other than some commissioning original art and design to decorate that final report, we don't anticipate any other significant resource costs.
 
-## Project idea: *Your idea here*
+We budget a cost of US$12,500, based on the following items.
 
-Feel free to add more project ideas here, if you happen to have write-access to this wiki--and in any event, you can [contact Jason McIntosh](mailto:jmac@jmac.org), drop by the `#docs` IRC channel on [irc.perl.org](http://www.irc.perl.org), or join the `#season-of-docs` channel in [the Write the Docs Slack](https://www.writethedocs.org/slack/).
+|Item|Amount|Running Total|Notes|
+|---|---|---|---|
+|Audit and report|10,000|10,000|Paid to the technical writer hired for this project|
+|Volunteer stipends|500|11,500|3 volunteer stipends at 500 each|
+|Art and design|1,000|12,500|Original artwork and other design accompanying the final publication|
+|TOTAL| | 12,500| |
 
-The deadline to submit a final project proposal to Google is March 26, 2021 at 18:00 UTC.
+
+## Additional information
+
+As requested by Season of Docs protocol, some additional background about the entities behind this project:
+
+* **The Perl Foundation** is the organization coordinating this project. TPF is a charitable nonprofit that with the mission of supporting the ongoing maintenance and development of Perl (as well as its "sister language" Raku).
+
+    TPF has worked with Google-sponsored projects several times via the Google Summer of Code program. It has also submitted an application to a previous Season of Docs iteration. The organization's collected experience with both of these programs led it to confidently adopt this project as a TPF-coordinated effort.
+    
+    The primary liaison between this project and TPF will be Makoto Nozaki, the organization's Secretary.
+    
+    The Perl Foundation's website is at <https://www.perlfoundation.org>.
+
+* **Jason McIntosh**, the lead organizer of this project, is a professional technical writer and the head of Perl's new documentation team.
+
+    In 2020, Jason accepted a grant from The Perl Foundation to create a new style guide for Perl. This process involved hiring a freelance editor to assist with the style guide's own style, and working with many community volunteers to assure the final document's quality through a "docs as code" review process.
+    
+    The style guide will be officially released as part of Perl version 5.34, slated for mid-2021.
+    
+    Jason also has extensive experience with project leadership, particularly as president and co-founder of [Interactive Fiction Technology Foundation](https://iftechfoundation.org), a digital arts nonprofit. His website is at <https://jmac.org>.
