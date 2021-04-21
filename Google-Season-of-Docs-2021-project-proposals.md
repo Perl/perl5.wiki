@@ -44,8 +44,6 @@ We estimate the total time required to complete this project as between three an
 
 ### Project personnel
 
-At the time of this application, the project's organizer is in contact with a number of candidates for the technical writer role.
-
 While the writer should ideally have experience in auditing documentation and comfort with reading programming-language docs, they need not have prior expertise with Perl. Given the project's interest in improving approachability for new users, an outsider's perspective might even prove advantageous here.
 
 The project's dedicated volunteer support team so far includes Jason McIntosh and Dan Book, the latter of whom created [Perl's official documentation website](https://perldoc.pl).
@@ -71,6 +69,9 @@ We budget a cost of US$12,500, based on the following items.
 |Art and design|1,000|12,500|Original artwork and other design accompanying the final publication|
 |TOTAL| | 12,500| |
 
+## How to apply
+
+To apply to this position as a writer, please read and follow [Google's guide for Season of Docs applicants]. Send your resume/CV, links to past work, statements of interest, and any other relevant material to Jason McIntosh at <jmac@jmac.org>.
 
 ## Additional information
 
