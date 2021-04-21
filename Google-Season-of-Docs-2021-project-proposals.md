@@ -71,7 +71,7 @@ We budget a cost of US$12,500, based on the following items.
 
 ## How to apply
 
-To apply to this position as a writer, please read and follow [Google's guide for Season of Docs applicants]. Send your resume/CV, links to past work, statements of interest, and any other relevant material to Jason McIntosh at <jmac@jmac.org>.
+To apply to this position as a writer, please read and follow [Google's guide for Season of Docs applicants](https://developers.google.com/season-of-docs/docs/tech-writer-guide). Send your resume/CV, links to past work, statements of interest, and any other relevant material to Jason McIntosh at <jmac@jmac.org>.
 
 ## Additional information
 
