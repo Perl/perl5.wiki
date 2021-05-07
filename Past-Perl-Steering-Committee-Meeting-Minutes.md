@@ -6,4 +6,4 @@
 - [[SC Notes 2020-08-11]]
 - [[SC Notes 2020-08-18]]
 
-Back to The [[Perl Steering Committee]]
+Back to The [[Perl Steering Council]]
