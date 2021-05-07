@@ -1,6 +1,6 @@
 # Perl Governance
 
-The Perl Steering Committee consists of three people, as of 2021-04-29 that is:
+The Perl Steering Council consists of three people, as of 2021-04-29 that is:
 
   1. Ricardo Signes
   2. Neil Bowers
