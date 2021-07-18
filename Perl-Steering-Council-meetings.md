@@ -24,3 +24,4 @@
 * [#025 2021-06-18](https://www.nntp.perl.org/group/perl.perl5.porters/2021/06/msg260708.html)
 * [#026 2021-06-25](https://www.nntp.perl.org/group/perl.perl5.porters/2021/07/msg260752.html)
 * [#027 2021-07-02](https://www.nntp.perl.org/group/perl.perl5.porters/2021/07/msg260858.html)
+* [#028 2021-07-09](https://www.nntp.perl.org/group/perl.perl5.porters/2021/07/msg260897.html)
