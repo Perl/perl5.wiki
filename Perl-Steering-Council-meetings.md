@@ -30,5 +30,8 @@
 * [#031 2021-07-30](https://www.nntp.perl.org/group/perl.perl5.porters/2021/07/msg261002.html)
 * [#033 2021-08-13](https://www.nntp.perl.org/group/perl.perl5.porters/2021/08/msg261300.html)
 * [#034 2021-08-20](https://www.nntp.perl.org/group/perl.perl5.porters/2021/08/msg261409.html)
+* [#035 2021-08-27](https://www.nntp.perl.org/group/perl.perl5.porters/2021/10/msg261639.html)
 * [#036 2021-09-03](https://www.nntp.perl.org/group/perl.perl5.porters/2021/09/msg261485.html)
 * [#037 2021-09-10](https://www.nntp.perl.org/group/perl.perl5.porters/2021/09/msg261526.html)
+* [#038 2021-09-17](https://www.nntp.perl.org/group/perl.perl5.porters/2021/10/msg261644.html)
+* [#041 2021-10-07](https://www.nntp.perl.org/group/perl.perl5.porters/2021/10/msg261700.html)
