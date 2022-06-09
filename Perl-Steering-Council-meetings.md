@@ -1,7 +1,21 @@
 * [#049 2022-01-07](https://www.nntp.perl.org/group/perl.perl5.porters/2022/01/msg262350.html)
 * [#050 2022-01-14](https://www.nntp.perl.org/group/perl.perl5.porters/2022/01/msg262479.html)
 * [#051 2022-01-21](https://www.nntp.perl.org/group/perl.perl5.porters/2022/01/msg262580.html)
-* [#052 2021-01-28](https://www.nntp.perl.org/group/perl.perl5.porters/2022/02/msg262656.html)
+* [#052 2022-01-28](https://www.nntp.perl.org/group/perl.perl5.porters/2022/02/msg262656.html)
+* [#053 2022-02-04](https://www.nntp.perl.org/group/perl.perl5.porters/2022/02/msg262747.html)
+* [#054 2022-02-11](https://www.nntp.perl.org/group/perl.perl5.porters/2022/02/msg262856.html)
+* [#055 2022-02-18](https://www.nntp.perl.org/group/perl.perl5.porters/2022/02/msg262935.html)
+* [#056 2022-02-25](https://www.nntp.perl.org/group/perl.perl5.porters/2022/03/msg263189.html)
+* [#057 2022-03-04](https://www.nntp.perl.org/group/perl.perl5.porters/2022/03/msg263260.html)
+* [#058 2022-03-11](https://www.nntp.perl.org/group/perl.perl5.porters/2022/03/msg263374.html)
+* [#059 2022-03-17](https://www.nntp.perl.org/group/perl.perl5.porters/2022/03/msg263392.html)
+* [#060 2022-03-25](https://www.nntp.perl.org/group/perl.perl5.porters/2022/03/msg263417.html)
+* [#061 2022-04-01](https://www.nntp.perl.org/group/perl.perl5.porters/2022/04/msg263449.html)
+* [#062 2022-04-08](https://www.nntp.perl.org/group/perl.perl5.porters/2022/04/msg263561.html)
+* [#064 2022-04-22](https://www.nntp.perl.org/group/perl.perl5.porters/2022/04/msg263670.html)
+* [#065 2022-05-13](https://www.nntp.perl.org/group/perl.perl5.porters/2022/05/msg263725.html)
+* [#066 2022-05-20](https://www.nntp.perl.org/group/perl.perl5.porters/2022/05/msg263730.html)
+* [#067 2022-06-03](https://www.nntp.perl.org/group/perl.perl5.porters/2022/06/msg263937.html)
 
 ## Previous years
 
