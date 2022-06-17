@@ -16,6 +16,8 @@
 * [#065 2022-05-13](https://www.nntp.perl.org/group/perl.perl5.porters/2022/05/msg263725.html)
 * [#066 2022-05-20](https://www.nntp.perl.org/group/perl.perl5.porters/2022/05/msg263730.html)
 * [#067 2022-06-03](https://www.nntp.perl.org/group/perl.perl5.porters/2022/06/msg263937.html)
+* [#068 2022-06-10](https://www.nntp.perl.org/group/perl.perl5.porters/2022/06/msg263980.html)
+* [#069 2022-06-17](https://www.nntp.perl.org/group/perl.perl5.porters/2022/06/msg264046.html)
 
 ## Previous years
 
