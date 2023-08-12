@@ -1,10 +1,10 @@
 # Perl Governance
 
-The Perl Steering Council consists of three people, as of 2021-06-23 that is:
+The Perl Steering Council consists of three people, as of 2023-08-09 that is:
 
-  1. Ricardo Signes
-  2. Neil Bowers
-  3. Paul Evans
+  1. Graham Knop
+  2. Paul Evans
+  3. Philippe Bruhat
 
 The committee's responsibilities are described in [perlgov](https://perldoc.perl.org/perlgov#The-Steering-Council).
 
